@@ -1,1 +1,1 @@
-![https://www.youtube.com/watch?v=QH2-TGUlwu4](https://github.com/mvdn95/Markdown/blob/master/Wikia/longcat.jpg)
+ [![](https://www.youtube.com/watch?v=QH2-TGUlwu4)](https://github.com/mvdn95/Markdown/blob/master/Wikia/longcat.jpg)
