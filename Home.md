@@ -1,1 +1,1 @@
-![RGERED](/Wikia/longcat.jpg)
+![](/Wikia/longcat.jpg)
