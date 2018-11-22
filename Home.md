@@ -6,6 +6,6 @@ La serie se centra en Luluco una chica que vive en Ogikubo, que solo quiere vivi
 
 |   |Main Characters|   |
 |:--- |:---|:---|
-|[Luluco](https://github.com/mvdn95/Markdown/wiki/Luluc)|[AΩ Nova](https://github.com/mvdn95/Markdown/wiki/A%CE%A9)| [Midori](https://github.com/mvdn95/Markdown/wiki/Midor) |
+|[Luluco](https://github.com/mvdn95/Markdown/wiki/Luluco)|[AΩ Nova](https://github.com/mvdn95/Markdown/wiki/A%CE%A9)| [Midori](https://github.com/mvdn95/Markdown/wiki/Midori) |
 
 
