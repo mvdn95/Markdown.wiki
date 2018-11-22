@@ -10,5 +10,5 @@
 | __Edad__ |   ???   |
 | __Procedencia__ | Nada |
 | __Ocupación__ | Patrulla espacial |
-| __Compañeros__ | [Luluco](https://github.com/mvdn95/Markdown/wiki/Luluco) Novia
-|| [Midori](https://github.com/mvdn95/Markdown/wiki/Midori) Compañera |
+| __Compañeros__ | [Luluco](https://github.com/mvdn95/Markdown/wiki/Luluco) 
+|| [Midori](https://github.com/mvdn95/Markdown/wiki/Midori)  |
