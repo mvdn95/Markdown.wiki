@@ -1,8 +1,8 @@
 ![Logo](https://github.com/mvdn95/Markdown/blob/master/Wikia/Wiki-wordmark.png)
 
-Space patrol Luluco en un anime corto producido por el estudio Trigger, emitido por primera vez en Japón en Abril del 2016.
+__Space Patrol Luluco__ en un anime corto producido por el estudio __Trigger__, emitido por primera vez en Japón en Abril del 16.
 
-La serie se centra en Luluco una chica que vive en Ogikubo, que solo quiere vivir una vida normal pero acaba por alistarse en las fuerzas espaciales
+La serie se centra en *Luluco* una chica que vive en *Ogikubo*, que solo quiere vivir una vida normal pero acaba por alistarse en las fuerzas espaciales
 ***
 |   |Main|   |
 |:--- |:---|:---|
