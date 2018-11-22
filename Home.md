@@ -1,1 +1,4 @@
- [![](https://www.youtube.com/watch?v=QH2-TGUlwu4)](https://github.com/mvdn95/Markdown/blob/master/Wikia/longcat.jpg)
+![Logo](https://github.com/mvdn95/Markdown/blob/master/Wikia/Wiki-wordmark.png)
+
+Main Characters
+[Luluco](https://github.com/mvdn95/Markdown/wiki/Luluc) [AΩ Nova](https://github.com/mvdn95/Markdown/wiki/A%CE%A9) [Midori](https://github.com/mvdn95/Markdown/wiki/Midor)
