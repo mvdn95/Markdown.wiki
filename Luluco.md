@@ -10,8 +10,8 @@
 | __Edad__ |   13   |
 | __Procedencia__ | Ogikubo (Via Lactea) |
 | __Ocupación__ | Patrulla espacial |
-| __Compañeros__ | [AΩ Nova](https://github.com/mvdn95/Markdown/wiki/A%CE%A9-Nova) Novio
-|| [Midori](https://github.com/mvdn95/Markdown/wiki/Midori) Amiga (?) |
+| __Compañeros__ | [AΩ Nova](https://github.com/mvdn95/Markdown/wiki/A%CE%A9-Nova)
+|| [Midori](https://github.com/mvdn95/Markdown/wiki/Midori) |
 
 
 
