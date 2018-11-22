@@ -1,1 +1,1 @@
- 
+ [![Logo](https://github.com/mvdn95/Markdown/blob/master/Wikia/Wiki-wordmark.png)](https://github.com/mvdn95/Markdown/wiki)
